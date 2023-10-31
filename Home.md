@@ -1,1 +1,14 @@
 Welcome to the multiwayPython wiki!
+
+<u>Pipeline
+
+1. Load Data
+2. Pairwise Matching `pMatch`
+   * `rungraphMatchBatch`
+3. Construct Coordinate Matrix `C`
+4. Multi-Object Matching `jMatch`, `jmInfo`, `tInfo`
+   * [`runJointMatch`](https://github.com/Multi-View-Image-Matching-Swarthmore/multiwayPython/wiki/Multi%E2%80%90Object-Matching#runjointmatch)
+5. Evaluation
+   * `X1`, `X2`, `X0`
+   * `evalMMatch(X1, X0)`
+   * `evalMMatch(X2, X0)`
