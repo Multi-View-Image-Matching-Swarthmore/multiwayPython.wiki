@@ -1,6 +1,6 @@
 # Multi-Object Matching
 
-## runJoinMatch
+## runJointMatch
  Inputs
 * pMatch: pairwise matching results, numpy array of pairwiseMatches class
 * C: 2xM coordinate matrix
