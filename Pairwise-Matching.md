@@ -1,6 +1,7 @@
 # Pairwise Matching
 
 ## runGraphMatchBatch
+Run Graph Matching on a batch of images.
 `pMatch = runGraphMatchBatch(datapath,viewList,'all', 0, wEdge=0);`
 
 ### Inputs
@@ -14,9 +15,10 @@
 pairMa* tches: Numpy array of pairwiseMatches class, shape is (len(viewList), len(viewList))
 
 ### Other Method Calls
-* graphMatch
+* [graphMatch](#graphMatch)
 
 ## graphMatch
+Run Graph Matching on two images.
 `matchData = graphMatch(viewPair, wEdge)`
 
 ### Inputs
@@ -35,8 +37,8 @@ pairMa* tches: Numpy array of pairwiseMatches class, shape is (len(viewList), le
 * mData: a pairwiseMatches class
 
 ### Other Method Calls
-* initMatch
-* greedyMatch
+* [initMatch](#initMatch)
+* [greedyMatch](#greedyMatch)
 
 ## initMatch
 Performs initial Matching
