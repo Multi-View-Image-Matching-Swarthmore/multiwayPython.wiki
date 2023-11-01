@@ -1,5 +1,6 @@
 ## runGraphMatchBatch
 Run Graph Matching on a batch of images.
+
 `pMatch = runGraphMatchBatch(datapath,viewList,'all', 0, wEdge=0);`
 
 ### Inputs
@@ -17,6 +18,7 @@ Run Graph Matching on a batch of images.
 
 ## graphMatch
 Run Graph Matching on two images.
+
 `matchData = graphMatch(viewPair, wEdge)`
 
 ### Inputs
