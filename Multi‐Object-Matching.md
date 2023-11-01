@@ -1,5 +1,3 @@
-# Multi-Object Matching
-
 ## runJointMatch
 
 ### Inputs
