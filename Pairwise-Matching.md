@@ -1,5 +1,3 @@
-# Pairwise Matching
-
 ## runGraphMatchBatch
 Run Graph Matching on a batch of images.
 `pMatch = runGraphMatchBatch(datapath,viewList,'all', 0, wEdge=0);`
