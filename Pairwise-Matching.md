@@ -10,7 +10,7 @@ Run Graph Matching on a batch of images.
 * wEdge: type of linear/graph matching (0, 1, 2, ect)
 
 ### Outputs
-pairMa* tches: Numpy array of pairwiseMatches class, shape is (len(viewList), len(viewList))
+* pairMatches: Numpy array of pairwiseMatches class, shape is (len(viewList), len(viewList))
 
 ### Other Method Calls
 * [graphMatch](#graphMatch)
