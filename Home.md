@@ -13,5 +13,6 @@ Welcome to the multiwayPython wiki!
    * `evalMMatch(X1, X0)`
    * `evalMMatch(X2, X0)`
 
-Inputs: TBD
-Outputs: Overlap, Precision, Recall
+**Inputs**: TBD
+
+**Outputs**: Overlap, Precision, Recall
