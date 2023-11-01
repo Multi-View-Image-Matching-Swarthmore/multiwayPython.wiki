@@ -3,7 +3,7 @@ Run Graph Matching on a batch of images.
 `pMatch = runGraphMatchBatch(datapath,viewList,'all', 0, wEdge=0);`
 
 ### Inputs
-* datapath: filepath ot image class
+* datapath: filepath of image class
 * viewList: list of hypercols files for class
 * pairingMode: type of pairing mode for matches (all, loop, neighbor)
 * pairingParam: the radius of the neighborhood if pairing mode is loop or neighbor
